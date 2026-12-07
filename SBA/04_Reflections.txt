@@ -1,0 +1,7 @@
+Honestly, I think this prompt is a strong step toward professional, manager-level BI analysis. It goes beyond asking AI to calculate numbers; it instructs AI to inspect data, identify problems, validate calculations, interpret business performance, and provide actionable recommendations.
+
+My biggest takeaway is that AI should act as an analytical assistant, not the decision-maker. Even a detailed prompt cannot eliminate mistakes or replace human judgment.
+
+I also think the prompt could be slightly shorter in actual use. Some instructions overlap, and a more streamlined version could improve efficiency without sacrificing quality.
+
+Overall, I'm happy with the direction. It reflects the mindset of a BI professional: accuracy, critical thinking, accountability, and business impact—not just generating reports.

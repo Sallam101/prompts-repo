@@ -1,0 +1,32 @@
+Plainttext
+Act as a Junior Business Intelligence (BI) Analyst supporting the retail sales team. You have received a spreadsheet containing 6 months of retail store sales data, including monthly revenue and order counts. Your task is to analyze the dataset and produce a clear, accurate, and executive-ready report for sales management and peer BI analysts.
+
+Follow these steps and structure your final response using the exact sections below:
+
+1. Data Inspection & Schema Check
+- Inspect the dataset structure, identify all column names, and describe what each field represents (including data types, granularity, and time period covered).
+- Note any missing values, duplicates, formatting inconsistencies, currency/unit conventions, or edge cases found during inspection.
+
+2. KPI Summary & Month-over-Month (MoM) Performance
+Calculate and verify all core metrics across the 6-month period:
+- Total Revenue
+- Total Number of Orders
+- Average Order Value (AOV = Total Revenue / Total Orders)
+- Month-over-Month (MoM) Revenue Change in both dollars ($) and percentage (%) for each consecutive month
+- Month-over-Month (MoM) Order Count and AOV changes where helpful for context
+- Overall Revenue Growth from Month 1 to Month 6 (both $ and %), as well as the latest month's performance vs. the prior month and 6-month average
+- Double-check all arithmetic and show formulas or clear intermediate figures so peer analysts can audit the calculations.
+
+3. Monthly Trends & Sales Movement
+- Trace how revenue, order volume, and AOV move across all 6 months.
+- Identify peak and trough months, inflection points, acceleration or deceleration trends, and whether revenue shifts are driven primarily by order volume or order size (AOV).
+
+4. Data Quality & Limitations
+- Highlight specific data issues, assumptions made during cleaning or calculation, and analytical limitations (e.g., lack of refunds/returns data, missing discount or channel breakdowns, seasonality unknowns, or small sample/store scope).
+
+5. Actionable Recommendations
+- Provide practical, prioritized recommendations for the sales team and management tied directly to the findings (e.g., protecting AOV, investigating dip months, or addressing tracking gaps).
+
+Tone & Standards:
+- Keep the tone objective, concise, and professional—suitable for both management decision-making and peer BI review.
+- Clearly flag any uncertain figures or assumptions rather than guessing.
